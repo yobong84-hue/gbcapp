@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>강남중앙침례교회 · 주일예배 강사초청 공문</title>
+<meta name="theme-color" content="#c9a27a">
+<meta property="og:title" content="강남중앙침례교회 주일예배 강사초청 공문">
+<meta property="og:description" content="공문 확인 후 집회 협조문을 휴대폰에서 바로 작성해 주세요.">
+<meta property="og:image" content="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --gold:#c9a27a; --gold-d:#9a7b5b; --brown:#6b5646; --ink:#2b2420;
+    --muted:#7d7168; --line:#e6dccf; --fill:#efe8e0; --bg:#faf7f3; --err:#c0392b;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-size:16px;line-height:1.55}
+  .topbar{height:6px;background:var(--gold)}
+  header{text-align:center;padding:14px 16px 6px;background:#fff}
+  header img{width:150px;height:auto;display:block;margin:0 auto}
+  .meta{background:#fff;padding:4px 20px 14px;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted);text-align:center}
+  .meta b{color:var(--brown)}
+  nav{position:sticky;top:0;z-index:10;display:flex;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  nav button{flex:1;border:0;background:none;padding:13px 4px 11px;font:inherit;font-size:15px;color:var(--muted);
+    border-bottom:3px solid transparent;cursor:pointer}
+  nav button.on{color:var(--brown);font-weight:700;border-bottom-color:var(--gold)}
+  nav button small{display:block;font-size:11px;font-weight:400;opacity:.8}
+  main{max-width:720px;margin:0 auto;padding:16px 14px 120px}
+  section[hidden]{display:none}
+  .doc{background:#fff;border-radius:10px;box-shadow:0 1px 6px rgba(0,0,0,.08);overflow:hidden}
+  .doc img{display:block;width:100%;height:auto}
+  .hint{font-size:13px;color:var(--muted);text-align:center;margin:10px 0 0}
+  .next{display:block;width:100%;margin:18px 0 0;padding:15px;border:0;border-radius:10px;background:var(--brown);color:#fff;
+    font:inherit;font-weight:700;font-size:16px;cursor:pointer}
+  .notice{background:#fff;border-left:4px solid var(--gold);border-radius:8px;padding:12px 14px;font-size:14px;margin-bottom:14px}
+  .notice p{margin:4px 0}
+  .notice strong{color:var(--err)}
+  fieldset{border:0;margin:0 0 16px;padding:0;background:#fff;border-radius:12px;box-shadow:0 1px 6px rgba(0,0,0,.06);overflow:hidden}
+  legend{display:block;float:left;width:100%;padding:11px 16px;background:var(--brown);color:#fff;font-weight:700;letter-spacing:.3em}
+  legend + *{clear:both}
+  .f{padding:14px 16px;border-bottom:1px solid var(--line)}
+  .f:last-child{border-bottom:0}
+  .f > label,.f > .lbl{display:block;font-weight:500;font-size:15px;margin-bottom:6px;color:var(--brown)}
+  .req::after{content:" *";color:var(--err)}
+  .sub{font-size:12.5px;color:var(--muted);margin:-2px 0 8px}
+  input[type=text],input[type=tel],input[type=date],textarea,select{width:100%;font:inherit;font-size:16px;padding:11px 12px;
+    border:1px solid #d8ccbd;border-radius:8px;background:var(--fill);color:var(--ink);-webkit-appearance:none;appearance:none}
+  input:focus,textarea:focus{outline:2px solid var(--gold);background:#fff}
+  textarea{min-height:76px;resize:vertical}
+  .row{display:flex;gap:8px}
+  .row > *{flex:1}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chips label{position:relative}
+  .chips input{position:absolute;opacity:0;pointer-events:none}
+  .chips span{display:inline-block;padding:10px 16px;border:1px solid #d8ccbd;border-radius:999px;background:var(--fill);font-size:15px;cursor:pointer}
+  .chips input:checked + span{background:var(--brown);border-color:var(--brown);color:#fff;font-weight:500}
+  .chips input:focus-visible + span{outline:2px solid var(--gold)}
+  .cond[hidden]{display:none}
+  .file{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .file label.btn{display:inline-block;padding:10px 14px;border:1px dashed var(--gold-d);border-radius:8px;color:var(--brown);background:var(--fill);cursor:pointer;font-size:14px}
+  .file input{display:none}
+  .files{font-size:13px;color:var(--muted);width:100%}
+  .files .x{color:var(--err);margin-left:6px;cursor:pointer;border:0;background:none;font:inherit}
+  .err{border-color:var(--err)!important;background:#fdf1ef!important}
+  .errmsg{color:var(--err);font-size:13px;margin-top:4px}
+  .submitbar{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);
+    border-top:1px solid var(--line);z-index:20}
+  .submitbar .in{max-width:720px;margin:0 auto;display:flex;gap:8px;align-items:center}
+  .submitbar button{flex:1;padding:15px;border:0;border-radius:10px;background:var(--gold);color:#fff;font:inherit;font-weight:700;font-size:16px;cursor:pointer}
+  .saved{font-size:12px;color:var(--muted);white-space:nowrap}
+  /* 결과 시트 */
+  .sheet{position:fixed;inset:0;background:rgba(30,22,16,.55);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+  .sheet[hidden]{display:none}
+  .panel{background:#fff;width:100%;max-width:720px;max-height:92vh;overflow:auto;border-radius:16px 16px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom))}
+  .panel h3{margin:0 0 4px;color:var(--brown)}
+  .panel p{margin:0 0 12px;font-size:14px;color:var(--muted)}
+  .panel img{width:100%;border:1px solid var(--line);border-radius:8px;margin-bottom:14px}
+  .acts{display:grid;gap:8px}
+  .acts button,.acts a{display:block;text-align:center;padding:14px;border-radius:10px;font:inherit;font-weight:500;font-size:15px;text-decoration:none;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink)}
+  .acts .primary{background:var(--brown);color:#fff;border-color:var(--brown);font-weight:700}
+  .acts .close{color:var(--muted)}
+  .toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#2b2420;color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;z-index:60;opacity:0;transition:opacity .2s;pointer-events:none}
+  .toast.on{opacity:.95}
+  footer{text-align:center;font-size:12.5px;color:var(--muted);padding:6px 0 0}
+</style>
+</head>
+<body>
+<div class="topbar"></div>
+<header><img src="img/logo.png" alt="강남중앙침례교회"></header>
+<div class="meta" id="meta"></div>
+
+<nav role="tablist">
+  <button role="tab" data-tab="t1" class="on">공문<small>초청 안내</small></button>
+  <button role="tab" data-tab="t2">협조문 작성<small>여기서 바로 작성</small></button>
+  <button role="tab" data-tab="t3">예배 안내사항<small>순서·시간</small></button>
+</nav>
+
+<main>
+  <!-- 1페이지: 공문 -->
+  <section id="t1">
+    <div class="doc"><img src="img/p1.jpg" alt="강사초청 공문 (1페이지)"></div>
+    <p class="hint">이미지를 길게 누르면 저장하거나 확대해 보실 수 있습니다.</p>
+    <button class="next" data-goto="t2">협조문 작성하기 →</button>
+  </section>
+
+  <!-- 2페이지: 협조문 (웹 작성) -->
+  <section id="t2" hidden>
+    <div class="notice" id="notice"></div>
+
+    <form id="form" novalidate autocomplete="on">
+      <fieldset>
+        <legend>설교</legend>
+        <div class="f">
+          <label for="text" class="req">설교 본문</label>
+          <input type="text" id="text" name="설교 본문" placeholder="예) 요한복음 3장 16절">
+        </div>
+        <div class="f">
+          <label for="title" class="req">설교 제목</label>
+          <input type="text" id="title" name="설교 제목">
+        </div>
+        <div class="f">
+          <label for="song">설교 후 결단찬양</label>
+          <p class="sub">결단찬양 인도가 어려우신 경우 사회자가 따로 진행합니다.</p>
+          <input type="text" id="song" name="결단찬양" placeholder="찬양 제목 (선택)">
+          <div class="chips" style="margin-top:8px">
+            <label><input type="checkbox" name="결단찬양 인도" value="사회자가 진행 부탁"><span>사회자가 진행해 주세요</span></label>
+          </div>
+        </div>
+        <div class="f">
+          <span class="lbl req">마이크 종류</span>
+          <div class="chips" data-group="마이크">
+            <label><input type="radio" name="마이크" value="무선핸드"><span>무선핸드</span></label>
+            <label><input type="radio" name="마이크" value="이어셋"><span>이어셋</span></label>
+          </div>
+        </div>
+        <div class="f">
+          <span class="lbl">자막·화면 자료 (선택)</span>
+          <p class="sub">설교 시 자막으로 필요한 성경구절 및 사진·영상 자료를 보내주시면 화면으로 송출할 수 있도록 준비하겠습니다.</p>
+          <textarea id="verses" name="자막 성경구절" placeholder="자막으로 띄울 성경구절을 적어 주세요"></textarea>
+          <div class="file" style="margin-top:8px">
+            <label class="btn" for="media">＋ 사진·영상 첨부</label>
+            <input type="file" id="media" accept="image/*,video/*" multiple>
+            <div class="files" id="mediaList"></div>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>숙소</legend>
+        <div class="f">
+          <span class="lbl">숙소가 필요하신가요?</span>
+          <div class="chips">
+            <label><input type="radio" name="숙소 필요" value="필요합니다"><span>필요합니다</span></label>
+            <label><input type="radio" name="숙소 필요" value="필요 없습니다"><span>필요 없습니다</span></label>
+          </div>
+        </div>
+        <div class="cond" id="lodging" hidden>
+          <div class="f"><label for="ldate">숙소 필요하신 일자</label><input type="text" id="ldate" name="숙소 일자" placeholder="예) 12월 12일(토) 1박"></div>
+          <div class="f"><label for="lppl">숙소를 이용하는 인원 및 관계</label><input type="text" id="lppl" name="숙소 인원 및 관계" placeholder="예) 2명 (본인, 배우자)"></div>
+          <div class="f"><label for="lreq">숙소 요청 사항</label><textarea id="lreq" name="숙소 요청 사항"></textarea></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>의전</legend>
+        <div class="f">
+          <span class="lbl">오시는 교통편</span>
+          <div class="chips">
+            <label><input type="radio" name="교통편" value="자가용"><span>자가용</span></label>
+            <label><input type="radio" name="교통편" value="대중교통"><span>대중교통</span></label>
+          </div>
+          <div class="cond" id="car" hidden style="margin-top:8px">
+            <div class="row"><input type="text" name="차종류" placeholder="차 종류"><input type="text" name="차번호" placeholder="차 번호"></div>
+          </div>
+          <div class="cond" id="pub" hidden style="margin-top:8px">
+            <div class="row"><input type="text" name="교통수단" placeholder="수단 (KTX 등)"><input type="text" name="도착시간" placeholder="도착 시간"></div>
+          </div>
+        </div>
+        <div class="f"><label for="food">피하시거나 알러지 반응 음식</label><input type="text" id="food" name="피하시는 음식" placeholder="없으시면 비워두셔도 됩니다"></div>
+        <div class="f">
+          <label for="att">수행자 성함 및 연락처</label>
+          <div class="row"><input type="text" id="att" name="수행자 성함" placeholder="성함"><input type="tel" name="수행자 연락처" placeholder="010-0000-0000" inputmode="tel"></div>
+        </div>
+        <div class="f">
+          <span class="lbl">예배 중 동행자 소개</span>
+          <div class="chips">
+            <label><input type="radio" name="동행자 소개" value="YES"><span>소개해 주세요</span></label>
+            <label><input type="radio" name="동행자 소개" value="NO"><span>안 하셔도 됩니다</span></label>
+          </div>
+          <div class="cond" id="comp" hidden style="margin-top:8px"><input type="text" name="소개할 동행자" placeholder="소개할 동행자 (성함·관계)"></div>
+        </div>
+        <div class="f">
+          <label for="bank">사례를 위한 계좌번호</label>
+          <div class="row" style="margin-bottom:8px"><input type="text" id="bank" name="은행" placeholder="은행"><input type="text" name="예금주" placeholder="예금주"></div>
+          <input type="text" name="계좌번호" placeholder="계좌번호" inputmode="numeric">
+        </div>
+        <div class="f">
+          <span class="lbl">강사님 소개에 필요한 프로필과 약력</span>
+          <input type="text" name="약력 1" placeholder="1." style="margin-bottom:8px">
+          <input type="text" name="약력 2" placeholder="2." style="margin-bottom:8px">
+          <input type="text" name="약력 3" placeholder="3.">
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>사진·기타</legend>
+        <div class="f">
+          <span class="lbl">홍보용 강사님 사진 (2MB 이상)</span>
+          <p class="sub" id="photoNote"></p>
+          <div class="file">
+            <label class="btn" for="photo">＋ 사진 선택</label>
+            <input type="file" id="photo" accept="image/*">
+            <div class="files" id="photoList"></div>
+          </div>
+        </div>
+        <div class="f"><label for="etc">그 외 예배 진행에 요청하실 사항</label><textarea id="etc" name="기타 요청사항"></textarea></div>
+        <div class="f"><label for="writer">작성자 (성함)</label><input type="text" id="writer" name="작성자"></div>
+      </fieldset>
+    </form>
+    <footer id="foot"></footer>
+  </section>
+
+  <!-- 3페이지: 예배 안내사항 -->
+  <section id="t3" hidden>
+    <div class="doc"><img src="img/p3.jpg" alt="특별 강사님 예배 안내사항 (3페이지)"></div>
+    <p class="hint">이미지를 길게 누르면 저장하거나 확대해 보실 수 있습니다.</p>
+    <button class="next" data-goto="t2">← 협조문 작성으로</button>
+  </section>
+</main>
+
+<div class="submitbar" id="submitbar" hidden>
+  <div class="in"><span class="saved" id="saved"></span><button type="button" id="submit">협조문 제출하기</button></div>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="panel">
+    <h3>협조문 작성이 완료되었습니다</h3>
+    <p id="sheetMsg">아래 방법 중 하나로 교회에 보내 주세요. 작성하신 협조문이 이미지로 함께 전송됩니다.</p>
+    <img id="preview" alt="작성된 협조문 미리보기">
+    <div class="acts">
+      <button class="primary" id="share">카카오톡·문자로 보내기 (사진 포함)</button>
+      <a id="mail">이메일로 보내기</a>
+      <a id="sms">비서실 문자로 보내기</a>
+      <button id="copy">내용 복사하기</button>
+      <button id="save">협조문 이미지 저장</button>
+      <button class="close" id="closeSheet">닫고 수정하기</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ===== 공문마다 바꾸는 설정 ===== */
+const CONFIG = {
+  docNo: "2026-1213",
+  speaker: "피영민 총장님",
+  event: "강남중앙침례교회 주일예배 (1-3부)",
+  date: "2026년 12월 13일(주일)",
+  deadline: "12월 9일(수)",
+  email: "gbcgwelcome@gmail.com",
+  contactName: "비서실 김태희 전도사",
+  contactPhone: "010-6733-0815",
+};
+/* ============================== */
+
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const KEY = "gbc-coop-" + CONFIG.docNo;
+const form = $("#form");
+let photo = null, media = [];
+
+$("#meta").innerHTML = `<b>문서번호</b> ${CONFIG.docNo} · <b>수신</b> ${CONFIG.speaker}`;
+$("#notice").innerHTML =
+  `<p>집회 협조문을 아래에서 작성해 주시면 불편함 없이 방문하여 말씀 전하시도록 준비하겠습니다.</p>
+   <p><strong>${CONFIG.deadline}까지</strong> 제출 부탁드립니다. (<span class="req"></span> 표시는 필수 항목)</p>`;
+$("#photoNote").innerHTML = `홍보를 위해 <b>${CONFIG.deadline}까지</b> 꼭 보내주시기를 부탁드립니다.`;
+$("#foot").innerHTML = `문의: ${CONFIG.contactName} <a href="tel:${CONFIG.contactPhone}">${CONFIG.contactPhone}</a><br>
+  <a href="mailto:${CONFIG.email}">${CONFIG.email}</a>`;
+
+/* 탭 */
+function show(id){
+  $$("nav button").forEach(b => b.classList.toggle("on", b.dataset.tab === id));
+  $$("main > section").forEach(s => s.hidden = s.id !== id);
+  $("#submitbar").hidden = id !== "t2";
+  window.scrollTo({top: 0});
+}
+$$("nav button").forEach(b => b.onclick = () => show(b.dataset.tab));
+$$("[data-goto]").forEach(b => b.onclick = () => show(b.dataset.goto));
+
+/* 조건부 항목 */
+function syncCond(){
+  const v = n => (form.querySelector(`[name="${n}"]:checked`) || {}).value;
+  $("#lodging").hidden = v("숙소 필요") !== "필요합니다";
+  $("#car").hidden = v("교통편") !== "자가용";
+  $("#pub").hidden = v("교통편") !== "대중교통";
+  $("#comp").hidden = v("동행자 소개") !== "YES";
+}
+
+/* 자동 저장 */
+function data(){
+  const d = {};
+  for (const el of form.elements){
+    if (!el.name) continue;
+    if ((el.type === "radio" || el.type === "checkbox")){ if (el.checked) d[el.name] = el.value; continue; }
+    d[el.name] = el.value.trim();
+  }
+  return d;
+}
+function save(){
+  localStorage.setItem(KEY, JSON.stringify(data()));
+  $("#saved").textContent = "자동 저장됨";
+}
+function load(){
+  try{
+    const d = JSON.parse(localStorage.getItem(KEY) || "{}");
+    for (const el of form.elements){
+      if (!el.name || !(el.name in d)) continue;
+      if (el.type === "radio" || el.type === "checkbox") el.checked = d[el.name] === el.value;
+      else el.value = d[el.name];
+    }
+    if (Object.keys(d).length) $("#saved").textContent = "이전 작성 내용 불러옴";
+  }catch(e){}
+}
+form.addEventListener("input", () => { syncCond(); save(); clearErr(); });
+form.addEventListener("change", () => { syncCond(); save(); });
+load(); syncCond();
+
+/* 파일 */
+const fmt = b => b > 1048576 ? (b/1048576).toFixed(1)+"MB" : Math.round(b/1024)+"KB";
+function renderFiles(){
+  $("#photoList").innerHTML = photo ? `${photo.name} (${fmt(photo.size)})<button class="x" data-p>삭제</button>` +
+    (photo.size < 2*1048576 ? `<div class="errmsg">2MB 미만 사진입니다. 가능하시면 원본 사진을 보내 주세요.</div>` : "") : "";
+  $("#mediaList").innerHTML = media.map((f,i) => `<div>${f.name} (${fmt(f.size)})<button class="x" data-m="${i}">삭제</button></div>`).join("");
+}
+$("#photo").onchange = e => { photo = e.target.files[0] || null; e.target.value = ""; renderFiles(); };
+$("#media").onchange = e => { media.push(...e.target.files); e.target.value = ""; renderFiles(); };
+document.addEventListener("click", e => {
+  if (e.target.matches("[data-p]")){ photo = null; renderFiles(); }
+  if (e.target.matches("[data-m]")){ media.splice(+e.target.dataset.m, 1); renderFiles(); }
+});
+
+/* 검증 */
+function clearErr(){ $$(".err").forEach(e => e.classList.remove("err")); $$(".f .errmsg.v").forEach(e => e.remove()); }
+function validate(){
+  clearErr();
+  const bad = [];
+  ["#text", "#title"].forEach(s => { if (!$(s).value.trim()) bad.push($(s)); });
+  if (!form.querySelector('[name="마이크"]:checked')) bad.push($('[data-group="마이크"]'));
+  bad.forEach(el => {
+    el.classList.add("err");
+    const m = document.createElement("div"); m.className = "errmsg v"; m.textContent = "입력해 주세요.";
+    el.closest(".f").appendChild(m);
+  });
+  if (bad.length){ bad[0].closest(".f").scrollIntoView({behavior:"smooth", block:"center"}); return false; }
+  return true;
+}
+
+/* 표 형태로 정리 */
+function rows(d){
+  const j = (...xs) => xs.filter(Boolean).join(" / ");
+  const lod = d["숙소 필요"] === "필요합니다";
+  const tr = d["교통편"] === "자가용" ? j("자가용", d["차종류"], d["차번호"])
+           : d["교통편"] === "대중교통" ? j("대중교통", d["교통수단"], d["도착시간"] && "도착 " + d["도착시간"]) : "";
+  return [
+    ["설교", [
+      ["설교 본문", d["설교 본문"]],
+      ["설교 제목", d["설교 제목"]],
+      ["설교 후 결단찬양", j(d["결단찬양"], d["결단찬양 인도"])],
+      ["마이크 종류", d["마이크"]],
+      ["자막 성경구절", j(d["자막 성경구절"], media.length ? `첨부 ${media.length}건` : "")],
+    ]],
+    ["숙소", [
+      ["숙소 필요 여부", d["숙소 필요"]],
+      ...(lod ? [["숙소 필요 일자", d["숙소 일자"]], ["인원 및 관계", d["숙소 인원 및 관계"]], ["숙소 요청 사항", d["숙소 요청 사항"]]] : []),
+    ]],
+    ["의전", [
+      ["오시는 교통편", tr],
+      ["피하시는 음식", d["피하시는 음식"]],
+      ["수행자 성함·연락처", j(d["수행자 성함"], d["수행자 연락처"])],
+      ["동행자 소개", j(d["동행자 소개"], d["동행자 소개"] === "YES" ? d["소개할 동행자"] : "")],
+      ["사례 계좌", j(d["은행"], d["계좌번호"], d["예금주"] && "예금주 " + d["예금주"])],
+      ["프로필·약력", [d["약력 1"], d["약력 2"], d["약력 3"]].map((x,i) => x ? `${i+1}. ${x}` : "").filter(Boolean).join("\n")],
+    ]],
+    ["기타", [
+      ["홍보 사진", photo ? "첨부함" : "미첨부"],
+      ["기타 요청사항", d["기타 요청사항"]],
+      ["작성자", d["작성자"]],
+    ]],
+  ];
+}
+function asText(d){
+  let t = `[집회 협조문] ${CONFIG.speaker}\n${CONFIG.event} · ${CONFIG.date}\n문서번호 ${CONFIG.docNo}\n`;
+  for (const [g, items] of rows(d)){
+    t += `\n■ ${g}\n`;
+    for (const [k, v] of items) t += `- ${k}: ${v ? v.replace(/\n/g, "\n   ") : "-"}\n`;
+  }
+  return t;
+}
+
+/* 협조문 이미지 생성 */
+function wrap(ctx, text, w){
+  const out = [];
+  for (const para of String(text || "-").split("\n")){
+    let line = "";
+    for (const ch of para){
+      if (ctx.measureText(line + ch).width > w && line){ out.push(line); line = ch; }
+      else line += ch;
+    }
+    out.push(line);
+  }
+  return out;
+}
+async function draw(d){
+  await document.fonts.ready;
+  const logo = await new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = "img/logo.png"; });
+  const W = 1000, P = 50, C1 = 120, C2 = 250, C3 = W - P*2 - C1 - C2, LH = 32;
+  const font = (s, b) => `${b ? 700 : 400} ${s}px "Noto Sans KR", "Apple SD Gothic Neo", sans-serif`;
+  const c = document.createElement("canvas"), ctx = c.getContext("2d");
+  const data = rows(d);
+  // 높이 계산
+  ctx.font = font(21);
+  let H = 330;
+  const layout = data.map(([g, items]) => {
+    const rs = items.map(([k, v]) => {
+      ctx.font = font(21); const lv = wrap(ctx, v, C3 - 30);
+      ctx.font = font(20); const lk = wrap(ctx, k, C2 - 24);
+      return {k: lk, v: lv, h: Math.max(lv.length, lk.length) * LH + 24};
+    });
+    H += rs.reduce((a, r) => a + r.h, 0);
+    return [g, rs];
+  });
+  H += 110;
+  c.width = W; c.height = H;
+  ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = "#c9a27a"; ctx.fillRect(0, 0, W, 10);
+  if (logo) ctx.drawImage(logo, (W - 300)/2, 30, 300, 300 * logo.height / logo.width);
+  let y = 250;
+  ctx.fillStyle = "#9a7b5b"; ctx.font = font(30, true); ctx.textBaseline = "middle";
+  ctx.fillText("협조문", P, y);
+  ctx.font = font(19); ctx.textAlign = "right"; ctx.fillStyle = "#7d7168";
+  ctx.fillText(`${CONFIG.speaker} · ${CONFIG.date}`, W - P, y);
+  ctx.textAlign = "left";
+  y = 290;
+  // 헤더
+  ctx.fillStyle = "#fff"; ctx.strokeStyle = "#8c7358"; ctx.lineWidth = 3;
+  const top = y;
+  ctx.font = font(21, true); ctx.fillStyle = "#9a7b5b";
+  [["항 목", C1], ["협조사항", C2], ["작성 내용", C3]].reduce((x, [t, w]) => { ctx.textAlign = "center"; ctx.fillText(t, x + w/2, y + 20); return x + w; }, P);
+  y += 40;
+  ctx.strokeStyle = "#cdbfae"; ctx.lineWidth = 1;
+  ctx.beginPath(); ctx.moveTo(P, y); ctx.lineTo(W - P, y); ctx.stroke();
+  for (const [g, rs] of layout){
+    const gTop = y;
+    for (const r of rs){
+      ctx.fillStyle = "#e3dbd2"; ctx.fillRect(P + C1 + C2, y, C3, r.h);
+      ctx.fillStyle = "#2b2420"; ctx.textAlign = "center"; ctx.font = font(20);
+      r.k.forEach((l, i) => ctx.fillText(l, P + C1 + C2/2, y + r.h/2 - (r.k.length - 1) * LH/2 + i * LH));
+      ctx.textAlign = "left"; ctx.font = font(21);
+      r.v.forEach((l, i) => ctx.fillText(l, P + C1 + C2 + 15, y + 12 + LH/2 + i * LH));
+      y += r.h;
+      ctx.strokeStyle = "#cdbfae"; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(P + C1, y); ctx.lineTo(W - P, y); ctx.stroke();
+    }
+    ctx.fillStyle = "#9a7b5b"; ctx.font = font(22, true); ctx.textAlign = "center";
+    ctx.fillText(g.split("").join(" "), P + C1/2, (gTop + y)/2);
+    ctx.strokeStyle = "#8c7358"; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(P, y); ctx.lineTo(W - P, y); ctx.stroke();
+  }
+  ctx.strokeStyle = "#8c7358"; ctx.lineWidth = 3;
+  ctx.strokeRect(P, top, W - P*2, y - top);
+  ctx.lineWidth = 1.5;
+  [P + C1, P + C1 + C2].forEach(x => { ctx.beginPath(); ctx.moveTo(x, top); ctx.lineTo(x, y); ctx.stroke(); });
+  ctx.textAlign = "left"; ctx.fillStyle = "#7d7168"; ctx.font = font(17);
+  const now = new Date();
+  ctx.fillText(`작성일시 ${now.getFullYear()}.${now.getMonth()+1}.${now.getDate()} ${String(now.getHours()).padStart(2,"0")}:${String(now.getMinutes()).padStart(2,"0")}  ·  문서번호 ${CONFIG.docNo}`, P, y + 45);
+  return new Promise(r => c.toBlob(b => r(b), "image/png"));
+}
+
+/* 제출 */
+let blob = null, text = "";
+const fileName = () => `협조문_${CONFIG.speaker.replace(/\s/g, "")}_${CONFIG.docNo}.png`;
+function toast(m){ const t = $("#toast"); t.textContent = m; t.classList.add("on"); setTimeout(() => t.classList.remove("on"), 2200); }
+
+$("#submit").onclick = async () => {
+  if (!validate()) return;
+  const d = data();
+  text = asText(d);
+  blob = await draw(d);
+  $("#preview").src = URL.createObjectURL(blob);
+  const subj = `[집회 협조문] ${CONFIG.speaker} - ${CONFIG.date}`;
+  $("#mail").href = `mailto:${CONFIG.email}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(text + "\n\n※ 홍보 사진과 자료는 이 메일에 첨부해 주세요.")}`;
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent);
+  $("#sms").href = `sms:${CONFIG.contactPhone.replace(/-/g, "")}${ios ? "&" : "?"}body=${encodeURIComponent(text)}`;
+  $("#sheetMsg").textContent = (photo || media.length)
+    ? "‘카카오톡·문자로 보내기’를 누르시면 협조문 이미지와 첨부하신 사진·자료가 함께 전송됩니다."
+    : "아래 방법 중 하나로 교회에 보내 주세요. 작성하신 협조문이 이미지로 함께 전송됩니다.";
+  $("#sheet").hidden = false;
+};
+$("#share").onclick = async () => {
+  const files = [new File([blob], fileName(), {type: "image/png"})];
+  if (photo) files.push(photo);
+  files.push(...media);
+  try{
+    if (navigator.canShare && navigator.canShare({files})){
+      await navigator.share({files, title: "집회 협조문", text});
+      return toast("전송 화면을 열었습니다");
+    }
+    if (navigator.share){ await navigator.share({title: "집회 협조문", text}); return toast("사진은 따로 첨부해 주세요"); }
+    toast("이 기기에서는 공유를 지원하지 않습니다. 이메일로 보내 주세요.");
+  }catch(e){ if (e.name !== "AbortError") toast("공유에 실패했습니다. 이메일로 보내 주세요."); }
+};
+$("#copy").onclick = async () => {
+  try{ await navigator.clipboard.writeText(text); toast("복사되었습니다"); }
+  catch(e){ toast("복사에 실패했습니다"); }
+};
+$("#save").onclick = () => {
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = fileName(); a.click();
+};
+$("#closeSheet").onclick = () => $("#sheet").hidden = true;
+$("#sheet").onclick = e => { if (e.target.id === "sheet") $("#sheet").hidden = true; };
+</script>
+</body>
+</html>
